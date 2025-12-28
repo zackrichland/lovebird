@@ -53,3 +53,4 @@ struct User {
 
 `id` can initially be generated and persisted in `UserDefaults` if we don't want to do full auth yet.
 
+

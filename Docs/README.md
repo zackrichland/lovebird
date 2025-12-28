@@ -45,3 +45,4 @@ This repo focuses on building the **core drawing trackpad and inbox**, with Supa
 
 See `ARCHITECTURE.md` and `SUPABASE_SCHEMA.md` for details.
 
+
